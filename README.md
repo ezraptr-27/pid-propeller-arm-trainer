@@ -7,7 +7,7 @@ Alat bantu pembelajaran kendali PID (dengan Complementary Filter) untuk sistem *
 | File | Deskripsi |
 |---|---|
 | `arduino_cf_pid_v4_calib.ino` | Firmware Arduino (Uno/Nano). Berisi PID + Complementary Filter + kalibrasi MPU6050 dalam satu sketch. |
-| `SkripsiFinalV5.pde` | Dashboard Processing: kontrol PID real-time, simulasi Ziegler-Nichols, Auto-Tune, dan tab kalibrasi MPU6050. |
+| `SkripsiFinalV52.pde` | Dashboard Processing: kontrol PID real-time, simulasi Ziegler-Nichols, Auto-Tune, dan tab kalibrasi MPU6050. |
 
 ## Kebutuhan
 
